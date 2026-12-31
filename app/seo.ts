@@ -2,7 +2,7 @@
  * Single source of truth for site-wide SEO values.
  * Change the domain here and it propagates to metadata, robots, sitemap and JSON-LD.
  */
-export const SITE_URL = "https://darkiex.dev";
+export const SITE_URL = "https://gmdev.hu";
 export const SITE_NAME = "Gehér Marcell";
 export const SITE_TITLE = "Gehér Marcell | Full Stack Web Developer";
 export const SITE_DESCRIPTION =
